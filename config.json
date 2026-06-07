@@ -1,0 +1,13 @@
+{
+    "api_id": 29393668,
+    "api_hash": "3415c2367fcdd7281947b7d21276fc3a",
+    "phone": "+79001853729",
+    "bot_token": "8085410883:AAF0AxQsNjO_9pJmVI51-eqeImznCrDPMsE",
+    "data_dir": ".",
+    "web_port": 8080,
+    "web_enabled": true,
+    "log_level": "info",
+    "inline_enabled": true,
+    "auto_backup_interval": 24,
+    "max_modules": 100
+}

@@ -1,0 +1,40 @@
+[package]
+name = "hikka"
+version = "3.0.0"
+edition = "2021"
+description = "Hikka Telegram Userbot — Rust rewrite with modern architecture"
+license = "AGPL-3.0"
+authors = ["Hikka Contributors"]
+repository = "https://github.com/hikariatama/Hikka"
+
+[dependencies]
+tokio = { version = "1", features = ["full"] }
+
+# Database
+sled = "0.34"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+# Web framework
+axum = "0.7"
+tower-http = { version = "0.5", features = ["fs"] }
+
+# CLI
+clap = { version = "4", features = ["derive"] }
+
+# Logging
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["json", "env-filter"] }
+
+# Error handling
+anyhow = "1"
+
+# Utilities
+chrono = { version = "0.4", features = ["serde"] }
+zip = "2"
+regex = "1"
+rand = "0.8"
+
+# HTTP client
+reqwest = { version = "0.11", features = ["json", "multipart"] }
+async-trait = "0.1"
